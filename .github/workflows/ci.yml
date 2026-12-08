@@ -38,7 +38,7 @@ jobs:
           cd rust-lib
           npm install
       - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.node-version }}
       - name: Install root dir dependencies
